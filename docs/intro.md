@@ -38,6 +38,8 @@ This site is the task-oriented docs hub. For the long-form protocol narrative, r
 - [Accounts and Ed25519 addresses](./accounts-overview)
 - [Transactions](./transactions-overview)
 - [Consensus](./consensus)
+- [Chain summaries and content TTL](./chain-summaries)
+- [Off-chain content and post metadata](./content-metadata)
 - [Custom namespaces](./namespaces)
 - [Content addresses (CADO)](./content-addresses)
 

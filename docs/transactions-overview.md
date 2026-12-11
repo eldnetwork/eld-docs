@@ -76,7 +76,7 @@ This is separate from the P2P challenge/response itself; it is the on-chain atte
 
 ### PostMessage (pinboard)
 
-Pinboard posts are **user-signed** off-chain payloads submitted to a node; the node validates them and broadcasts a **PostMessage** transaction. Fields include content key, message id, TTL (`expires_height`), visibility, optional topic and tags, content type, user fee, and the user’s signature.
+Pinboard posts are **user-signed** requests submitted to a node; the node validates them and broadcasts a **PostMessage** transaction. The transaction carries the content key, message id, TTL duration in blocks (`expires_height`; `0` uses the chain default), visibility, optional topic and tags, content type, user fee, and the user’s signature. The file bytes stay off the transaction. On delivery the node stores an absolute expiry of commit height plus that duration. See [Off-chain content and post metadata](./content-metadata).
 
 Optional **`namespace`** on the user request: when set, the post is tied to a **registered custom namespace** and indexed under `/@{namespace_slug}/{message_id}` instead of `/@eld/pinboard/post/{wallet}/{message_id}`. The posting wallet must be the namespace **owner** at submit time.
 

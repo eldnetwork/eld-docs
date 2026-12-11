@@ -11,6 +11,8 @@ const sidebars = {
     'faq',
     'roadmap',
     { type: 'doc', id: 'consensus', label: 'Consensus' },
+    { type: 'doc', id: 'chain-summaries', label: 'Chain summaries' },
+    { type: 'doc', id: 'content-metadata', label: 'Content and metadata' },
     { type: 'doc', id: 'accounts-overview', label: 'Accounts' },
     { type: 'doc', id: 'transactions-overview', label: 'Transactions' },
     {

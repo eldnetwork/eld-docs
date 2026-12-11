@@ -114,3 +114,4 @@ Together, **consensus validators** secure the chain, **capacity providers** offe
 - [Capacity Provider](capacity-provider) — registration, slots, Merkle commitments, and on-chain updates.
 - [P2P protocol (capacity provider)](capacity-provider-p2p-protocol) — how challenges and proofs are exchanged between validators and providers.
 - [Content addresses](content-addresses) — how content is named and tied to storage deals.
+- [Chain summaries and content TTL](./chain-summaries) — how expired posts let nodes replace old blocks with one summary.
