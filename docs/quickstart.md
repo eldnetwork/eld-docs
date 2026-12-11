@@ -5,15 +5,13 @@ description: Quickstart for Eld testnet — install eld-cli, create a wallet, re
 
 # Get started with Eld
 
-This quickstart gets you from zero to a signed transfer on the Eld testnet using **`eld-cli`**.
+Get a wallet, grab test tokens, and send your first transfer in a few commands.
 
-:::info Testnet
-Commands below target the public testnet. Faucet tokens have no mainnet value; endpoints and limits can change.
-:::
+These steps use the public testnet. Tokens have no real value.
 
-## 1. Install or obtain `eld-cli`
+## 1. Get the CLI
 
-Use the released **`eld-cli`** binary for your platform (see project releases / operator docs). Configure the node RPC and app API with `--cli-config` (default: `config/config.json`).
+Download `eld-cli` for your system (check releases). Point it at the testnet if it doesn’t already default there.
 
 Full command list: [Eld CLI reference](./eld-cli).
 
@@ -24,32 +22,26 @@ eld-cli create-wallet alice
 eld-cli get-wallet alice
 ```
 
-:::warning Private keys
-The wallet (including the private key) is stored locally, typically in `wallets.json`. Keep that file private.
-:::
+This creates a local file (usually `wallets.json`) with your private key. Keep that file private.
 
-## 3. Request test tokens
+## 3. Get test tokens
 
 ```bash
 eld-cli request-faucet 0x<your_address>
 eld-cli get-account 0x<your_address>
 ```
 
-## 4. Send a transfer
+## 4. Send tokens
 
 ```bash
 eld-cli transfer alice 0x<recipient_address> 1000000
 ```
 
-Learn envelopes and other types in [Transactions](./transactions-overview).
+That’s it. You now have a working account on the testnet.
 
 ## Next steps
 
-| Goal                       | Page                                     |
-| -------------------------- | ---------------------------------------- |
-| Understand the protocol    | [Litepaper](./litepaper)                 |
-| Register `@yourname`       | [Custom namespaces](./namespaces)        |
-| Post TTL-bounded content   | [Eld CLI](./eld-cli) pinboard commands   |
-| Provide storage capacity   | [Capacity provider](./capacity-provider) |
-| Browse addresses and CADOs | [Content addresses](./content-addresses) |
-| Common questions           | [FAQ](./faq)                             |
+- Understand the protocol → [Litepaper](./litepaper)
+- Register a name like `@alice` → [Namespaces](./namespaces)
+- Post short-lived content → [CLI](./eld-cli) pinboard commands
+- Store data for others → [Capacity provider](./capacity-provider)

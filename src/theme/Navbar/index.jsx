@@ -27,6 +27,8 @@ export const DOC_NAV = [
   { label: 'FAQ', to: '/faq' },
   { label: 'Roadmap', to: '/roadmap' },
   { label: 'Consensus', to: '/consensus' },
+  { label: 'Chain summaries', to: '/chain-summaries' },
+  { label: 'Content and metadata', to: '/content-metadata' },
   { label: 'Accounts', to: '/accounts-overview' },
   { label: 'Transactions', to: '/transactions-overview' },
   {

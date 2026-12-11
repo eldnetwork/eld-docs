@@ -20,34 +20,31 @@ description: Official Eld documentation hub — ephemeral content-addressed stor
   />
 </picture>
 
-Eld is a decentralized network for **short-lived digital information** — messages, files, session data, and app state that exist only as long as they are useful, then expire by protocol.
+Eld is a blockchain for short-lived data.
 
-This site is the task-oriented docs hub. For the long-form protocol narrative, read the [litepaper](./litepaper).
+Messages, files, session state, and app data that only need to exist for a while, then automatically disappear. You decide how long something should live (in blocks). The network keeps it available and checkable until that time, then stops serving it.
+
+This is the practical docs site. For the longer “why” story, read the [litepaper](./litepaper).
 
 ## Start here
 
-| Task                           | Page                                 |
-| ------------------------------ | ------------------------------------ |
-| Wallet, faucet, first transfer | [Get started with Eld](./quickstart) |
-| Protocol overview              | [Litepaper](./litepaper)             |
-| CLI commands                   | [Eld CLI reference](./eld-cli)       |
-| Common questions               | [FAQ](./faq)                         |
+| Task                           | Go here                                                               |
+| ------------------------------ | --------------------------------------------------------------------- |
+| Wallet, faucet, first transfer | [Quickstart](./quickstart)                                            |
+| Run a local node               | [eld-chain](https://github.com/eldnetwork/eld-chain) (Docker scripts) |
+| Protocol overview              | [Litepaper](./litepaper)                                              |
+| CLI commands                   | [Eld CLI](./eld-cli)                                                  |
+| Common questions               | [FAQ](./faq)                                                          |
 
 ## Core topics
 
-- [Accounts and Ed25519 addresses](./accounts-overview)
-- [Transactions](./transactions-overview)
-- [Consensus](./consensus)
-- [Chain summaries and content TTL](./chain-summaries)
-- [Off-chain content and post metadata](./content-metadata)
+- [Accounts and addresses](./accounts-overview)
+- [Transactions and fees](./transactions-overview)
+- [Consensus and epochs](./consensus)
+- [Blockchain compression (chain summaries)](./chain-summaries)
+- [Content addresses (how data is named)](./content-addresses)
 - [Custom namespaces](./namespaces)
-- [Content addresses (CADO)](./content-addresses)
+- [Off-chain content and post metadata](./content-metadata)
+- [Capacity providers](./capacity-provider) (people who store the data)
 
-## Capacity providers
-
-- [Run an Eld capacity provider](./capacity-provider)
-- [Capacity provider P2P protocol](./capacity-provider-p2p-protocol)
-
-## Also
-
-- [Roadmap](./roadmap) · [Website](https://www.eld.network) · [Explorer](https://explorer.eld.network)
+Also useful: [Roadmap](./roadmap) · [Website](https://www.eld.network) · [Explorer](https://explorer.eld.network)
